@@ -1,0 +1,7 @@
+- **Clock.** The Unix column is read as UTC and is the master clock. The 1-minute grid is in UTC. UK local time (Europe/London) is used only for behaviour plots in Section 2.
+- **Order.** Rows are sorted by Unix time (stable sort).
+- **Duplicates.** Rows with the same Unix timestamp are combined with rule `mean`: readings with the same timestamp describe the same moment, so averaging them is the least biased choice.
+- **Impossible values become missing, not zero.** Appliance readings above 4000 W (sensor limit), aggregate above 23000 W (about a 100 A supply), and negative power. Replaced counts: aggregate 62, appliance_1 787, appliance_2 35, appliance_3 116, appliance_4 1,543, appliance_5 192, appliance_6 33, appliance_7 373, appliance_8 151, appliance_9 43.
+- **Resample.** Mean of all readings inside each 60-second bucket. A bucket with no reading stays empty.
+- **Short gaps.** Empty runs of up to 5 minutes are filled with `ffill` (the official pipeline fills under 2 minutes with a forward fill). Longer runs are never partly filled.
+- **Long outages.** Runs longer than 5 minutes stay empty and are flagged in the `outage` column so later steps can exclude them.

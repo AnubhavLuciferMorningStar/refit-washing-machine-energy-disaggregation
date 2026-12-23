@@ -1,0 +1,3 @@
+- Peak window used (illustrative): 16:00 to 20:00 UK time. Share of washes that start in it: 17% on average (range 1% to 38% across 6 homes).
+- Typical home: 1.07 washes per observed day, median 546 Wh per wash. Energy that could move out of the window: about **0.77 kWh per home per week** if every peak wash moved.
+- Sample size sketch: a home's measured peak share has noise from two sources, differences between homes (SD 14.0 points, from only 6 homes) and chance with few washes in a 56-day pilot (SD 4.8 points). Combined SD 14.8 points. To detect a 10 point drop with 80% power at alpha 0.05 (two-sided test on home-level shares), a two-arm pilot needs roughly **35 homes per arm**. Treat this as a floor, because 6 homes give a weak estimate of the between-home spread.

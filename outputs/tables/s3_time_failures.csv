@@ -1,0 +1,3 @@
+case,house,start_local,true_energy_wh,predicted_energy_wh,other_plugs_on,what_i_would_do
+largest under-estimated cycle,5,2015-05-31 15:33,791.681071472168,1.7853137262320766,"appliance_2 (467 W), appliance_1 (126 W)",add longer-context features or a two-stage 'is a wash running' model; calibrate per home
+largest false alarm,8,2015-05-06 07:01,0.9862500054140886,1147.2901927677678,"appliance_3 (299 W), appliance_9 (64 W)","train with more examples of look-alike heavy loads (dishwasher, dryer, kettle); add a minimum-duration check on predicted cycles"

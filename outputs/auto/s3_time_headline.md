@@ -1,0 +1,3 @@
+- **Pooled over test homes:** gradient boosting MAE 20.3 W, RMSE 120.9 W, F1 for 'machine on' 0.42, energy error -16.5%. Hour-of-day profile: MAE 38.4 W, RMSE 188.3 W, F1 0.12, energy error -24.2%. Always-off: MAE 23.2 W.
+- **Per home (gradient boosting):** F1 ranges from 0.18 to 0.56; energy error from -68.7% to +28.3%.
+- **Cycles:** the model's predicted signal finds 54% of real cycles with 5% of its predicted cycles being real; median cycle-energy error 77%.

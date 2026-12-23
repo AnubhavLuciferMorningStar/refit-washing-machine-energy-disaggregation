@@ -1,0 +1,5 @@
+- **ON minute:** washing-machine power above **20 W**. This sits above standby noise and below the drum-motor phase.
+- **One cycle:** ON stretches separated by a pause of at most **10 minutes** are joined, because machines pause between fill, wash, rinse and spin.
+- **Real wash, not a blip:** a cycle must last at least **15 minutes** and use at least **20 Wh**.
+- **Outages:** a cycle that touches missing data or the edge of a series is dropped (`DROP_CENSORED_CYCLES = True`) because its start or end is unknown. Missing minutes are never counted as OFF.
+- All numbers live in `the configuration cell`; the sensitivity table below shows how much the counts move when they change.

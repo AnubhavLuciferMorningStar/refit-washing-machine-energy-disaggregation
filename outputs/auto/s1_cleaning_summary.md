@@ -1,0 +1,3 @@
+- Rows read: 8,518,763. After combining duplicate timestamps: 7,307,715.
+- 1-minute grid: 920,031 minutes. Minutes with no reading at all: 115,132.
+- Minutes filled as short gaps: 7,386. Minutes flagged as outage: 114,278 (12.42% of the grid).

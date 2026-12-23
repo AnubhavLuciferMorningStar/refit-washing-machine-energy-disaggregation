@@ -1,0 +1,24 @@
+[
+  {
+    "mode": "household",
+    "features": 79,
+    "train_rows": 526613,
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15
+    },
+    "zero_below_w": 50,
+    "val_minutes": 687785
+  },
+  {
+    "mode": "time",
+    "features": 79,
+    "train_rows": 585573,
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 31
+    },
+    "zero_below_w": 50,
+    "val_minutes": 962500
+  }
+]
